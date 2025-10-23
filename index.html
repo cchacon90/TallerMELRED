@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía del Participante - Taller de Monitoreo y Evaluación Educativa</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --azul: #114495;
+            --naranja: #ee9d08;
+            --rojo: #e6331b;
+            --amarillo: #ffed00;
+            --blanco: #ffffff;
+            --negro: #000000;
+            --gris-claro: #f5f5f5;
+            --gris-medio: #e0e0e0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--negro);
+            line-height: 1.6;
+            background-color: var(--blanco);
+            padding-bottom: 60px;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background-color: var(--azul);
+            color: var(--blanco);
+            padding: 15px 0;
+            margin-bottom: 30px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .title-container {
+            text-align: center;
+            flex-grow: 1;
+            margin: 0 15px;
+        }
+
+        .title-container h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .title-container h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        .intro {
+            background-color: var(--gris-claro);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--naranja);
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            color: var(--azul);
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--amarillo);
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-title .icon {
+            background-color: var(--azul);
+            color: var(--blanco);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .subsection {
+            margin-bottom: 20px;
+        }
+        
+        .subsection-title {
+            color: #114495;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .subsection-icon {
+            margin-right: 10px;
+            color: var(--rojo);
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .highlight-box {
+            background-color: #ee9d08;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+        
+        .reflection-box {
+            background-color: var(--gris-medio);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid var(--azul);
+        }
+        
+        .exercise-box {
+            background-color: var(--gris-claro);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid var(--naranja);
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .table th {
+            background-color: var(--azul);
+            color: var(--blanco);
+            text-align: left;
+            padding: 10px;
+        }
+        
+        .table td {
+            border: 1px solid var(--gris-medio);
+            padding: 10px;
+        }
+        
+        .table tr:nth-child(even) {
+            background-color: var(--gris-claro);
+        }
+        
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        .critical-box {
+            background-color: #ffcccb;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid var(--rojo);
+            font-weight: 500;
+        }
+        
+        .point-key {
+            background-color: #e6f3ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        
+        .references {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid var(--gris-medio);
+        }
+        
+        .tool-box {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px solid var(--azul);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="title-container">
+                    <h1>TALLER DE MONITOREO Y EVALUACIÓN EDUCATIVA</h1>
+                    <h2>Para Colegios e Instituciones Educativas</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+
+ <div class="container">
+        <div class="intro">
+            <h3>BIENVENIDA AL TALLER</h3>
+            <p>Este taller está diseñado para equipos educativos comprometidos con la transformación de sus instituciones. Durante las próximas sesiones, exploraremos cómo construir estrategias integrales de Monitoreo, Evaluación y Aprendizaje (MEL) que no solo cumplan con requerimientos administrativos, sino que impulsen cambios profundos en nuestras comunidades educativas.</p>
+            
+            <p><strong>¿Para quién es este taller?</strong> Docentes, directores/as, coordinadores/as pedagógicos y personal administrativo que buscan herramientas para sistematizar y potenciar sus prácticas educativas innovadoras.</p>
+
+            <div class="reflection-box">
+                <strong>REFLEXIÓN INICIAL</strong> <br><br> <strong>Empecemos desde nuestra experiencia:</strong> ¿Qué cambios profundos sueñan para su institución educativa? ¿Qué barreras han encontrado para implementar pedagogías más participativas y contextualizadas? <br><br> <strong>Pensemos en las regulaciones: </strong> ¿Han garantizado las regulaciones y modelos pedagógicos establecidos por el Estado una educación coherente con las necesidades reales del país? ¿Creen que las entidades encargadas de tomar estas decisiones tienen la ética, experiencia y formación necesaria? 
+            </div>
+        </div>
+   
+
+        <!-- Sección 1 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">1</span> FUNDAMENTOS: ¿POR QUÉ ES IMPOSIBLE MONITOREAR O EVALUAR SIN DEFINIR?</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    El problema de evaluar sin claridad conceptual
+                </h3>
+                
+                <p>Es imposible monitorear y evaluar algo que no se ha definido tanto teórica como metodológicamente. Si no tenemos claro qué entendemos por "calidad educativa", "aprendizaje significativo" o "desarrollo integral", ¿cómo podemos medirlos?</p>
+                
+                <div class="highlight-box">
+                    <strong>Ejemplo:</strong> Muchos colegios evalúan el "éxito académico" únicamente a través de calificaciones numéricas, sin haber definido qué significa realmente el éxito para su comunidad educativa. ¿Es memorizar contenidos? ¿Es desarrollar pensamiento crítico? ¿Es formar ciudadanos comprometidos con su entorno?
+                </div>
+                
+                <p>Además, es crucial verificar que nuestras definiciones cumplan con los lineamientos y marcos legales, pero también que sean coherentes con las necesidades y aspiraciones de nuestra comunidad educativa.</p>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                    </svg>
+                    Marcos de referencia existentes
+                </h3>
+                
+                <p>No es necesario inventar de cero. Existen múltiples referencias y herramientas que podemos adaptar a nuestro contexto:</p>
+                
+                <div class="tool-box">
+                    <strong>HERRAMIENTAS INTERNACIONALES:</strong>
+                    <ul>
+                        <li><strong>Teach Primary:</strong> Herramienta desarrollada por el Banco Mundial para observar y mejorar prácticas docentes en el aula</li>
+                        <li><strong>Stallings Classroom Observation System:</strong> Sistema de observación sistemática del uso del tiempo en el aula</li>
+                        <li><strong>Indicadores ODS 4:</strong> Marco de indicadores de los Objetivos de Desarrollo Sostenible sobre educación de calidad</li>
+                        <li><strong>Pruebas estandarizadas:</strong> EGRA (Early Grade Reading Assessment), EGMA (Early Grade Mathematics Assessment)</li>
+                    </ul>
+                </div>
+                
+                <div class="reflection-box">
+                    <strong>PERSPECTIVA CRÍTICA:</strong> Si bien estas herramientas son útiles, es fundamental analizarlas críticamente desde perspectivas latinoamericanas. Necesitamos explorar modelos de educación intercultural, teoría social crítica, pedagogías decoloniales y análisis que vayan más allá de las teorías occidentales tradicionales. Autores como Paulo Freire, Catherine Walsh, Boaventura de Sousa Santos y pedagogos indígenas ofrecen perspectivas valiosas.
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 2 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">2</span> ANÁLISIS CONTEXTUAL: CONOCIENDO NUESTRA REALIDAD</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Datos oficiales y estadísticas municipales
+                </h3>
+                
+                <p>El primer paso es conocer el contexto en el que opera nuestra institución educativa. Esto incluye analizar:</p>
+                
+                <table class="table">
+                    <tr>
+                        <th>Tipo de Dato</th>
+                        <th>Fuentes</th>
+                        <th>¿Por qué es importante?</th>
+                    </tr>
+                    <tr>
+                        <td>Demografía local</td>
+                        <td>INE, Censos municipales</td>
+                        <td>Conocer la población que atendemos</td>
+                    </tr>
+                    <tr>
+                        <td>Índices de pobreza</td>
+                        <td>SEGEPLAN, UNDP</td>
+                        <td>Entender barreras socioeconómicas</td>
+                    </tr>
+                    <tr>
+                        <td>Cobertura educativa</td>
+                        <td>MINEDUC, Anuarios estadísticos</td>
+                        <td>Identificar brechas de acceso</td>
+                    </tr>
+                    <tr>
+                        <td>Deserción escolar</td>
+                        <td>MINEDUC, registros locales</td>
+                        <td>Comprender factores de exclusión</td>
+                    </tr>
+                    <tr>
+                        <td>Contexto lingüístico</td>
+                        <td>ALMG, estudios locales</td>
+                        <td>Diseñar educación pertinente</td>
+                    </tr>
+                </table>
+                
+                <div class="highlight-box">
+                    <strong>Ejemplo práctico:</strong> Como vimos en los documentos de Santa Cruz la Laguna, el 89.3% de la población vive en pobreza, el 93.57% habla Kaqchikel como primera lengua, y solo el 60.41% tiene cobertura en primaria. Estos datos nos indican que cualquier modelo educativo debe considerar la educación bilingüe intercultural y estrategias para superar barreras económicas.
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    Datos propios: encuestas y diagnósticos internos
+                </h3>
+                
+                <p>Además de los datos oficiales, es crucial generar información propia sobre nuestra población estudiantil:</p>
+                
+                <ul>
+                    <li>Nivel educativo de las familias</li>
+                    <li>Lenguas habladas en el hogar</li>
+                    <li>Acceso a recursos educativos (libros, internet, espacios de estudio)</li>
+                    <li>Aspiraciones y expectativas educativas</li>
+                    <li>Saberes y conocimientos comunitarios</li>
+                </ul>
+                
+
+ <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <circle cx="12" cy="5" r="2"></circle>
+                        <circle cx="12" cy="19" r="2"></circle>
+                        <circle cx="5" cy="12" r="2"></circle>
+                        <circle cx="19" cy="12" r="2"></circle>
+                    </svg>
+                    Metodologías participativas con niños y niñas
+                </h3>
+                
+                <p>La niñez tienen mucho que decir sobre los problemas educativos. Metodologías para escucharlos:</p>
+                
+                <ul>
+                    <li><strong>Dibujos colectivos:</strong> "Dibuja tu escuela soñada vs. tu escuela real"</li>
+                    <li><strong>Teatro del oprimido infantil:</strong> Representar situaciones de injusticia escolar</li>
+                    <li><strong>Asambleas de aula:</strong> Espacios democráticos de análisis</li>
+                    <li><strong>Fotovoz:</strong> Fotografías de problemas y soluciones</li>
+                </ul>
+                
+                
+                
+                <div class="critical-box">
+                    <strong>REFLEXIÓN:</strong> Observemos cómo la niñez identifica problemas estructurales que los adultos solemos ignorar. No subestimemos su capacidad de análisis crítico.
+                </div>
+            </div>
+
+                <div class="exercise-box">
+                    <strong>EJERCICIO 1: Análisis Contextual</strong><br>
+                    En equipos, respondan:
+                    <ol>
+                        <li>¿Qué datos oficiales tienen sobre su municipio/comunidad?</li>
+                        <li>¿Qué información han recolectado internamente sobre sus estudiantes?</li>
+                        <li>¿Qué datos adicionales necesitarían para entender mejor su contexto?</li>
+                        <li>Diseñen una breve encuesta para conocer el perfil socioeducativo de sus familias</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 3 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">3</span> DEFINIENDO NUESTRO MODELO PEDAGÓGICO</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 6v6l4 2"></path>
+                    </svg>
+                    ¿Qué entendemos por modelo pedagógico?
+                </h3>
+                
+                <p>Un modelo pedagógico es el conjunto coherente de principios, teorías y prácticas que guían el proceso educativo. Debe responder a preguntas fundamentales:</p>
+                
+                <ul>
+                    <li>¿Para qué educamos? (finalidades)</li>
+                    <li>¿Qué tipo de ser humano queremos formar? (antropología pedagógica)</li>
+                    <li>¿Cómo entendemos el aprendizaje? (teorías del aprendizaje)</li>
+                    <li>¿Qué rol tienen docentes y estudiantes? (relaciones pedagógicas)</li>
+                    <li>¿Cómo evaluamos? (concepciones de evaluación)</li>
+                </ul>
+                
+                <div class="reflection-box">
+                    <strong>REFLEXIÓN CRÍTICA:</strong> Los modelos pedagógicos no son neutrales. Reflejan visiones del mundo, ideologías y relaciones de poder. Un modelo bancario ve al estudiante como receptor pasivo, mientras que un modelo crítico-liberador lo ve como sujeto transformador de su realidad.
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    Definición teórica y metodológica de conceptos clave
+                </h3>
+                
+                <p>Es fundamental definir operacionalmente los conceptos que guiarán nuestro trabajo:</p>
+                
+                <table class="table">
+                    <tr>
+                        <th>Concepto</th>
+                        <th>Definición Teórica</th>
+                        <th>Indicadores Observables</th>
+                    </tr>
+                    <tr>
+                        <td>Aprendizaje Significativo</td>
+                        <td>Proceso donde el estudiante relaciona nueva información con sus conocimientos previos y experiencias (Ausubel)</td>
+                        <td>
+                            - Conecta contenidos con su contexto<br>
+                            - Aplica conocimientos en situaciones reales<br>
+                            - Explica con sus propias palabras
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Pensamiento Crítico</td>
+                        <td>Capacidad de analizar, cuestionar y transformar la realidad (Freire, Giroux)</td>
+                        <td>
+                            - Formula preguntas profundas<br>
+                            - Identifica relaciones de poder<br>
+                            - Propone alternativas
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Interculturalidad</td>
+                        <td>Diálogo equitativo entre culturas que cuestiona relaciones de dominación (Walsh)</td>
+                        <td>
+                            - Valora saberes locales<br>
+                            - Usa lenguas maternas<br>
+                            - Cuestiona jerarquías culturales
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="exercise-box">
+                    <strong>EJERCICIO 2: Definiendo Conceptos Clave</strong><br>
+                    Identifiquen 5 conceptos fundamentales para su institución y:
+                    <ol>
+                        <li>Definan cada concepto con referencias teóricas (citen autores)</li>
+                        <li>Establezcan indicadores observables para cada uno</li>
+                        <li>Expliquen cómo estos conceptos responden a su contexto local</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M20 8v6M23 11h-6"></path>
+                    </svg>
+                    Principios pedagógicos institucionales
+                </h3>
+                
+                <p>Los principios pedagógicos son las creencias fundamentales que orientan todas las acciones educativas. Deben ser coherentes con el PEI (Proyecto Educativo Institucional) pero también responder a una visión crítica y transformadora.</p>
+                
+                <div class="highlight-box">
+                    <strong>Ejemplos de principios pedagógicos críticos:</strong>
+                    <ul>
+                        <li>La educación como práctica de la libertad, no de dominación</li>
+                        <li>El reconocimiento de los saberes ancestrales como válidos y necesarios</li>
+                        <li>La participación democrática de toda la comunidad educativa</li>
+                        <li>El cuestionamiento de las desigualdades sociales, económicas y culturales</li>
+                        <li>El desarrollo de la conciencia crítica y la acción transformadora</li>
+                    </ul>
+                </div>
+            </div>
+
+
+
+<div class="section">
+    
+    
+    <div class="subsection">
+        <h3 class="subsection-title">
+            <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            ¿Qué hace valiosa una propuesta pedagógica
+        </h3>
+        
+        <p>El valor de nuestra intervención educativa radica en superar las limitaciones de los enfoques tradicionales y construir una pedagogía transformadora. Desde una perspectiva crítica, debemos preguntarnos:</p>
+        
+        <ul>
+            <li>¿Qué tipo de aprendizajes generan transformación real y duradera?</li>
+            <li>¿Cómo formamos ciudadanos críticos y no solo receptores pasivos de información?</li>
+            <li>¿Cómo valoramos la diversidad de saberes y no solo el conocimiento hegemónico?</li>
+            <li>¿Cómo creamos capacidades de transformación social desde la educación primaria?</li>
+        </ul>
+        
+        
+    </div>
+    
+    <div class="subsection">
+        <h3 class="subsection-title">
+            <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            De lo tradicional a lo transformador: Generando valor educativo
+        </h3>
+        
+        <p>Una propuesta pedagógica valiosa se distingue por cómo reconceptualiza los elementos fundamentales de la intervención educativa:</p>
+        
+        <table class="table">
+            <tr>
+                <th>Enfoque Tradicional</th>
+                <th>Propuesta Pedagógica Crítica</th>
+            </tr>
+            <tr>
+                <td>Objetivo General: Mejorar la calidad educativa</td>
+                <td>Objetivo Transformador: Desarrollar conciencia crítica y capacidad de transformación social desde la infancia</td>
+            </tr>
+            <tr>
+                <td>Problema: Bajo rendimiento académico</td>
+                <td>Problema: Sistema educativo que reproduce desigualdades y silencia saberes locales</td>
+            </tr>
+            <tr>
+                <td>Solución: Más horas de clase y tareas</td>
+                <td>Solución: Pedagogías participativas que conecten escuela y comunidad</td>
+            </tr>
+            <tr>
+                <td>Beneficiarios: Estudiantes con bajo rendimiento</td>
+                <td>Participantes: Toda la comunidad educativa como sujetos de transformación</td>
+            </tr>
+        </table>
+    </div>
+
+   <div class="reflection-box">
+            <strong>REFLEXIÓN DE PAULO FREIRE:</strong> "La educación no cambia el mundo, cambia a las personas que van a cambiar el mundo." El valor de nuestra propuesta está en formar esas personas transformadoras desde la educación primaria.
+        </div>
+
+        </div>
+
+        <!-- Sección 4 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">4</span> TEORÍA DE CAMBIO: EL PERFIL DE EGRESO</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                    De la situación actual al futuro deseado
+                </h3>
+                
+                <p>En el contexto pedagógico, la teoría de cambio se traduce en el perfil de egreso: ¿qué tipo de estudiante queremos formar? Este perfil debe articular:</p>
+                
+                <ul>
+                    <li>Competencias académicas contextualizadas</li>
+                    <li>Habilidades socioemocionales</li>
+                    <li>Conciencia crítica y ciudadana</li>
+                    <li>Identidad cultural fortalecida</li>
+                    <li>Capacidad de transformación social</li>
+                </ul>
+                
+                <div class="reflection-box">
+                    <strong>PREGUNTA CLAVE:</strong> ¿Estamos formando personas para adaptarse al sistema existente o para transformarlo? ¿Nuestro perfil de egreso reproduce las desigualdades o las cuestiona?
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                    Construcción participativa del perfil
+                </h3>
+                
+                <p>El perfil de egreso no debe ser impuesto desde arriba, sino construido participativamente con:</p>
+                
+                <ul>
+                    <li>Estudiantes: ¿Qué aspiran a ser?</li>
+                    <li>Familias: ¿Qué esperan de la educación?</li>
+                    <li>Docentes: ¿Qué es posible y necesario?</li>
+                    <li>Comunidad: ¿Qué necesita el territorio?</li>
+                </ul>
+                
+                <div class="exercise-box">
+                    <strong>EJERCICIO 3: Construyendo el Perfil de Egreso</strong><br>
+                    <ol>
+                        <li>Analicen su perfil de egreso actual: ¿Quién lo diseñó? ¿Qué visión del mundo refleja?</li>
+                        <li>Identifiquen 3 características que reproduce el sistema actual</li>
+                        <li>Propongan 3 características transformadoras basadas en pedagogías críticas</li>
+                        <li>Diseñen un proceso participativo para reconstruir el perfil con toda la comunidad</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 5 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">5</span> PERFILES Y DIAGNÓSTICOS INSTITUCIONALES</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    Perfil del estudiantado
+                </h3>
+                
+                <p>Conocer a profundidad quiénes son nuestros estudiantes es fundamental. Esto va más allá de datos básicos:</p>
+                
+                <table class="table">
+                    <tr>
+                        <th>Dimensión</th>
+                        <th>Aspectos a Investigar</th>
+                        <th>Herramientas</th>
+                    </tr>
+                    <tr>
+                        <td>Socioeconómica</td>
+                        <td>Condiciones de vivienda, trabajo infantil, acceso a servicios</td>
+                        <td>Encuestas familiares, visitas domiciliarias</td>
+                    </tr>
+                    <tr>
+                        <td>Cultural-lingüística</td>
+                        <td>Lenguas habladas, prácticas culturales, saberes ancestrales</td>
+                        <td>Entrevistas, observación participante</td>
+                    </tr>
+                    <tr>
+                        <td>Académica</td>
+                        <td>Estilos de aprendizaje, intereses, dificultades</td>
+                        <td>Diagnósticos pedagógicos, portafolios</td>
+                    </tr>
+                    <tr>
+                        <td>Socioemocional</td>
+                        <td>Autoestima, relaciones, experiencias de discriminación</td>
+                        <td>Grupos focales, diarios reflexivos</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <circle cx="23" cy="7" r="3"></circle>
+                        <path d="M23 7v2a4 4 0 0 0 4-4v2"></path>
+                    </svg>
+                    Perfil del profesorado
+                </h3>
+                
+                <p>El diagnóstico docente debe ir más allá de títulos y años de experiencia:</p>
+                
+                <ul>
+                    <li><strong>Formación pedagógica:</strong> ¿Qué enfoques conocen y practican?</li>
+                    <li><strong>Conciencia crítica:</strong> ¿Cuestionan el sistema educativo hegemónico?</li>
+                    <li><strong>Competencias interculturales:</strong> ¿Valoran y utilizan los saberes locales?</li>
+                    <li><strong>Prácticas de aula:</strong> ¿Son coherentes con el modelo pedagógico declarado?</li>
+                    <li><strong>Necesidades formativas:</strong> ¿Qué requieren para transformar su práctica?</li>
+                </ul>
+                
+                
+                
+                <div class="exercise-box">
+                    <strong>EJERCICIO 4: Diagnóstico de Perfiles</strong><br>
+                    <ol>
+                        <li>Diseñen un instrumento para conocer el perfil integral de sus estudiantes (máximo 2 páginas)</li>
+                        <li>Elaboren una pauta de observación de prácticas docentes que incluya indicadores de pedagogía crítica</li>
+                        <li>Planifiquen cómo involucrar a las familias en este diagnóstico</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 6 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">6</span> DISEÑO DE INDICADORES CONTEXTUALIZADOS</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="20" x2="12" y2="10"></line>
+                        <line x1="16" y1="20" x2="16" y2="14"></line>
+                        <line x1="8" y1="20" x2="8" y2="18"></line>
+                    </svg>
+                    Tipos de indicadores educativos
+                </h3>
+                
+                <p>Los indicadores deben reflejar nuestra visión pedagógica y ser culturalmente pertinentes:</p>
+                
+                <table class="table">
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Ejemplo Tradicional</th>
+                        <th>Ejemplo Crítico/Contextualizado</th>
+                    </tr>
+                    <tr>
+                        <td>Proceso</td>
+                        <td>% de contenidos cubiertos del CNB</td>
+                        <td>% de contenidos conectados con saberes locales</td>
+                    </tr>
+                    <tr>
+                        <td>Resultado</td>
+                        <td>Promedio de calificaciones</td>
+                        <td>Nivel de pensamiento crítico demostrado</td>
+                    </tr>
+                    <tr>
+                        <td>Impacto</td>
+                        <td>% de graduados en universidad</td>
+                        <td>% de graduados comprometidos con su comunidad</td>
+                    </tr>
+                </table>
+                
+                <div class="reflection-box">
+                    <strong>REFLEXIÓN:</strong> Los indicadores tradicionales suelen medir adaptación al sistema. Necesitamos indicadores que midan transformación, empoderamiento y justicia social.
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    Establecimiento de línea base
+                </h3>
+                
+                <p>La línea base es nuestro punto de partida. Debe capturar no solo deficiencias sino también fortalezas y recursos comunitarios:</p>
+                
+                <ul>
+                    <li>Saberes y prácticas culturales presentes</li>
+                    <li>Niveles actuales de conciencia crítica</li>
+                    <li>Formas de organización y participación existentes</li>
+                    <li>Recursos pedagógicos propios (no solo los oficiales)</li>
+                </ul>
+                
+                <div class="highlight-box">
+                    <strong>Ejemplo de línea base integral:</strong><br>
+                    En lugar de solo medir "69.40% puede leer" (dato de Santa Cruz), profundizar:
+                    <ul>
+                        <li>¿En qué idiomas leen?</li>
+                        <li>¿Qué tipos de textos comprenden críticamente?</li>
+                        <li>¿Pueden leer su realidad social?</li>
+                        <li>¿Usan la lectura para transformar su entorno?</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 7 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">7</span> HERRAMIENTAS Y METODOLOGÍAS DE MONITOREO</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    Observación sistemática del aula
+                </h3>
+                
+                <p>Las herramientas de observación deben capturar la complejidad del acto educativo:</p>
+                
+                <div class="tool-box">
+                    <strong>ADAPTACIÓN DEL TEACH PRIMARY:</strong><br>
+                    Al instrumento original, agregar dimensiones como:
+                    <ul>
+                        <li><strong>Pertinencia cultural:</strong> Uso de lenguas maternas, incorporación de saberes locales</li>
+                        <li><strong>Pedagogía crítica:</strong> Promoción del cuestionamiento, análisis de poder</li>
+                        <li><strong>Participación democrática:</strong> Voz estudiantil en decisiones de aula</li>
+                        <li><strong>Conexión comunitaria:</strong> Vínculos con problemáticas locales</li>
+                    </ul>
+                </div>
+                
+                <p>El Sistema Stallings de uso del tiempo puede adaptarse para incluir:</p>
+                <ul>
+                    <li>Tiempo dedicado a diálogo y reflexión crítica</li>
+                    <li>Tiempo de trabajo colaborativo</li>
+                    <li>Tiempo de conexión teoría-práctica-contexto</li>
+                </ul>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    Evaluación alternativa del aprendizaje
+                </h3>
+                
+                <p>Más allá de pruebas estandarizadas, necesitamos formas de evaluación que respeten la diversidad:</p>
+                
+                <ul>
+                    <li><strong>Portafolios reflexivos:</strong> Documentan procesos, no solo productos</li>
+                    <li><strong>Proyectos comunitarios:</strong> Evalúan aplicación en contexto real</li>
+                    <li><strong>Autoevaluación y coevaluación:</strong> Desarrollan metacognición</li>
+                    <li><strong>Círculos de diálogo:</strong> Evalúan comprensión profunda</li>
+                    <li><strong>Demostraciones prácticas:</strong> Valoran saberes no escritos</li>
+                </ul>
+                
+                <div class="exercise-box">
+                    <strong>EJERCICIO 5: Diseño de Herramientas</strong><br>
+                    <ol>
+                        <li>Adapten una sección del Teach Primary incluyendo indicadores de pedagogía crítica e interculturalidad</li>
+                        <li>Diseñen una rúbrica para evaluar proyectos comunitarios estudiantiles</li>
+                        <li>Creen un protocolo de observación del uso del tiempo que valore procesos reflexivos</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 8 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">8</span> CUMPLIMIENTO DE LINEAMIENTOS Y MARCO LEGAL</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                    El PEI como herramienta de autonomía
+                </h3>
+                
+                <p>El Proyecto Educativo Institucional (PEI) es un espacio de relativa autonomía donde podemos plasmar nuestra visión pedagógica, siempre que cumpla con los mínimos legales:</p>
+                
+                <ul>
+                    <li>Alineación con competencias del CNB (pero con libertad de enfoque)</li>
+                    <li>Cumplimiento de días y horas lectivas (pero con flexibilidad metodológica)</li>
+                    <li>Respeto a derechos humanos y constitucionales</li>
+                    <li>Inclusión y no discriminación</li>
+                </ul>
+                
+                <div class="critical-box">
+                    <strong>ESTRATEGIA:</strong> Usar el lenguaje oficial estratégicamente. Por ejemplo, la "formación ciudadana" del CNB puede interpretarse como formación de ciudadanos críticos y transformadores, no solo obedientes.
+                </div>
+            </div>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Navegando las contradicciones
+                </h3>
+                
+                <p>Reconozcamos que existe tensión entre las demandas oficiales y las necesidades reales. Estrategias para navegar esto:</p>
+                
+                <ol>
+                    <li><strong>Documentación doble:</strong> Una para cumplimiento formal, otra para trabajo real</li>
+                    <li><strong>Reinterpretación creativa:</strong> Dar nuevo significado a conceptos oficiales</li>
+                    <li><strong>Alianzas estratégicas:</strong> Buscar supervisores y autoridades aliadas</li>
+                    <li><strong>Evidencia de resultados:</strong> Documentar mejoras para defender el modelo</li>
+                </ol>
+                
+                <div class="reflection-box">
+                    <strong>PARA PENSAR:</strong> ¿Cómo podemos cumplir con la letra de la ley mientras transformamos su espíritu? 
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 9 -->
+        <div class="section">
+            <h2 class="section-title"><span class="icon">9</span> PLAN DE ACCIÓN Y SIGUIENTE PASOS</h2>
+            
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="subsection-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path>
+                        <polyline points="13 2 13 9 20 9"></polyline>
+                    </svg>
+                    Ruta de implementación
+                </h3>
+                
+                <p>Para implementar un sistema de monitoreo y evaluación crítico y contextualizado:</p>
+                
+                <table class="table">
+                    <tr>
+                        <th>Fase</th>
+                        <th>Acciones</th>
+                        <th>Tiempo</th>
+                    </tr>
+                    <tr>
+                        <td>1. Diagnóstico participativo</td>
+                        <td>
+                            - Análisis contextual completo<br>
+                            - Diagnóstico de perfiles<br>
+                            - Identificación de fortalezas y necesidades
+                        </td>
+                        <td>2 meses</td>
+                    </tr>
+                    <tr>
+                        <td>2. Definición conceptual</td>
+                        <td>
+                            - Construcción colectiva del modelo pedagógico<br>
+                            - Definición de conceptos clave<br>
+                            - Diseño participativo del perfil de egreso
+                        </td>
+                        <td>2 meses</td>
+                    </tr>
+                    <tr>
+                        <td>3. Diseño de instrumentos</td>
+                        <td>
+                            - Adaptación de herramientas existentes<br>
+                            - Creación de instrumentos propios<br>
+                            - Validación con la comunidad
+                        </td>
+                        <td>1 mes</td>
+                    </tr>
+                    <tr>
+                        <td>4. Pilotaje</td>
+                        <td>
+                            - Implementación piloto<br>
+                            - Ajustes basados en experiencia<br>
+                            - Documentación de aprendizajes
+                        </td>
+                        <td>3 meses</td>
+                    </tr>
+                    <tr>
+                        <td>5. Institucionalización</td>
+                        <td>
+                            - Integración al PEI<br>
+                            - Formación docente continua<br>
+                            - Sistema de mejora continua
+                        </td>
+                        <td>Permanente</td>
+                    </tr>
+                </table>
+                
+                <div class="exercise-box">
+                    <strong>EJERCICIO FINAL: Plan de Acción Institucional</strong><br>
+                    <ol>
+                        <li>Identifiquen 3 acciones prioritarias para iniciar en su institución</li>
+                        <li>Definan responsables y aliados para cada acción</li>
+                        <li>Establezcan indicadores de avance para los primeros 3 meses</li>
+                        <li>Prevean posibles resistencias y estrategias para abordarlas</li>
+                    </ol>
+                </div>
+            
+            
+            
+        <div class="critical-box">
+            <strong>REFLEXIÓN FINAL:</strong> El monitoreo y evaluación no son herramientas neutrales. Pueden servir para controlar y homogenizar, o para liberar y transformar. La diferencia está en quién define qué se mide, cómo se mide, y para qué se usa esa información. Que este proceso sea siempre participativo, crítico y orientado a la justicia social.
+        </div>
+   
+</body>
+</html>
